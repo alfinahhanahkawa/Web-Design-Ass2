@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contact | Football Agency Sierra Leone</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h2>FOOTBALL AGENCY SIERRA LEONE</h2>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="players.html">Players</a>
+      <a href="match.html">Match</a>
+      <a href="about.html">About Us</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <section>
+    <h2 class="title">Contact Us</h2>
+
+    <div class="contact-grid">
+      <!-- Left: contact details -->
+      <div class="contact-details">
+        <h3>Get in touch</h3>
+        <p>Use the form to send us a message, or reach us directly via the phone and email below.</p>
+
+        <div class="info-block">
+          <strong>Office Address</strong>
+          <p>Standard Place, Freetown, Sierra Leone</p>
+        </div>
+
+        <div class="info-block">
+          <strong>Phone</strong>
+          <p>+232 76 123 456</p>
+        </div>
+
+        <div class="info-block">
+          <strong>Email</strong>
+          <p>info@footballagencysl.org</p>
+        </div>
+
+        <div class="info-block">
+          <strong>Office Hours</strong>
+          <p>Mon – Fri: 09:00 — 17:00<br>Sat: 09:00 — 13:00<br>Sun: Closed</p>
+        </div>
+
+        <div class="socials">
+          <strong>Follow Us</strong>
+          <p>
+            <a href="#" aria-label="Facebook">Facebook</a> •
+            <a href="#" aria-label="Twitter">Twitter</a> •
+            <a href="#" aria-label="Instagram">Instagram</a>
+          </p>
+        </div>
+
+        <!-- Map placeholder (replace with embedded map if required) -->
+        <div class="map-placeholder" aria-hidden="true">
+          <img src="images/map-placeholder.jpg" alt="Map placeholder showing agency location" />
+        </div>
+      </div>
+
+      <!-- Right: contact form -->
+      <div class="contact-form-wrap">
+        <form id="contactForm" action="#" method="post" novalidate>
+          <label for="name">Full name</label>
+          <input id="name" name="name" type="text" placeholder="Your full name" required />
+
+          <label for="email">Email address</label>
+          <input id="email" name="email" type="email" placeholder="you@example.com" required />
+
+          <label for="phone">Phone number</label>
+          <input id="phone" name="phone" type="tel" placeholder="+232 76 123 456" pattern="[0-9+\-\s]{7,20}" />
+
+          <label for="subject">Subject</label>
+          <input id="subject" name="subject" type="text" placeholder="Short subject" required />
+
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="6" placeholder="Write your message..." required></textarea>
+
+          <div class="form-row">
+            <input id="consent" name="consent" type="checkbox" />
+            <label for="consent" class="small">I agree to be contacted about my request.</label>
+          </div>
+
+          <button type="submit">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    ©2025 Football Agency Sierra Leone — Contact: info@footballagencysl.org
+  </footer>
+
+  <!-- Optional: small client-side validation -->
+  <script>
+    document.getElementById('contactForm').addEventListener('submit', function(e){
+      // Simple required field check (enhance as needed)
+      const required = ['name','email','subject','message'];
+      for(const id of required){
+        if(!document.getElementById(id).value.trim()){
+          alert('Please fill out the ' + id + ' field.');
+          document.getElementById(id).focus();
+          e.preventDefault();
+          return;
+        }
+      }
+      // no real submission in this front-end assignment
+      e.preventDefault();
+      alert('Message ready to be sent (front-end demo).');
+    });
+  </script>
+</body>
+</html>
